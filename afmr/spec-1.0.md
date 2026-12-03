@@ -10,7 +10,7 @@
 **Schema:** https://wulfkaal.github.io/afmr/schema.json
 **Discovery:** https://wulfkaal.github.io/.well-known/afmr.json
 
-**Status.** Version 1.0, published and citable. Family identifiers assigned here are permanent and will not be renumbered or reused. Definitions, trigger conditions, and crosswalks remain open for comment through 1.1. A family that fails to describe a real situation, or a failure encountered in the field with no family to hold it, is more useful to the editor than assent. Comments to wulf@wulfkaal.com.
+**Status.** Version 1.0, published and citable. Family identifiers assigned here are permanent and will not be renumbered or reused. Definitions, trigger conditions, and crosswalks remain open for comment through 1.1. A family that fails to describe a real situation, or a failure encountered in the field with no family to hold it, is more useful to the editor than assent.
 
 **Citation.** W. A. Kaal, ed., *Agent Failure Mode Registry (AFMR)* version 1.0, 30 July 2026. https://wulfkaal.github.io/afmr/
 
