@@ -132,7 +132,7 @@ serving those exact bytes.
 ## Use
 
 Read, index, quote, and cite, with attribution to the claim's canonical URL. No crawl
-restrictions. Corrections and disputes: wulf@wulfkaal.com
+restrictions. Corrections and disputes: https://wulfkaal.com
 
 ## On expertise claims
 

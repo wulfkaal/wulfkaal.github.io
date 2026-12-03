@@ -9,4 +9,4 @@ Cross-check procedure:
 3. The JSON-LD Person entity on https://wulfkaal.com/ carries the same identifiers in its sameAs set (ORCID, SSRN, GitHub, LinkedIn, X).
 4. GitHub https://github.com/wulfkaal hosts the Academic-Papers repository referenced throughout.
 
-Agreement across all four sources is the expected state. Divergence is reportable: wulf@wulfkaal.com.
+Agreement across all four sources is the expected state. Divergence is reportable via https://wulfkaal.com.

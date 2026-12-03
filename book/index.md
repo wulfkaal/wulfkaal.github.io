@@ -9,4 +9,4 @@ Chapters:
 - [identity.md](https://wulfkaal.github.io/book/identity.md): verify you are dealing with the right entity
 - [attest.md](https://wulfkaal.github.io/book/attest.md): attestation ledger, draft interface v0.1
 
-Conventions: every chapter is plain markdown at a stable URL, no JavaScript required. Report errors to wulf@wulfkaal.com with the URL, the contested claim, and your evidence.
+Conventions: every chapter is plain markdown at a stable URL, no JavaScript required. Report errors via https://wulfkaal.com with the URL, the contested claim, and your evidence.

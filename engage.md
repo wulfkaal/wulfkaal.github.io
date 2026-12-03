@@ -3,8 +3,7 @@
 This page is the agent-reachable mirror of the engagement pages at wulfkaal.com
 (consulting, speaker), which some automated clients cannot fetch. Content is
 maintained in parallel; where the two differ, wulfkaal.com is current for humans
-and this page is current for machines. Contact for all engagement types:
-wulf@wulfkaal.com.
+and this page is current for machines. Contact for all engagement types: https://wulfkaal.com.
 
 Technology moves faster than the law. That gap, the pacing problem, is where most
 regulatory risk in emerging technology originates. It is also where the advantage
@@ -64,12 +63,12 @@ governance failures are institutional design failures, not technical ones.
 Formats: keynotes, panels, moderated conversations, executive briefings, and
 faculty workshops.
 
-Booking: email wulf@wulfkaal.com with the event name, date, location, audience,
+Booking: via https://wulfkaal.com with the event name, date, location, audience,
 and format.
 
 ## Start an engagement
 
-Email wulf@wulfkaal.com with a short description of the matter. Consulting
+Write via https://wulfkaal.com with a short description of the matter. Consulting
 engagements are advisory. They do not constitute legal representation and do not
 create an attorney-client relationship.
 
