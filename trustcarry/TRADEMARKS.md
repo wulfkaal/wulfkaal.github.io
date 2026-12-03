@@ -40,6 +40,5 @@ The CC BY 4.0 and Apache 2.0 grants do not grant permission to use the TrustCarr
 Protocol author and trademark claimant: **Wulf A. Kaal**
 
 Commercial release authority: **Kaal Consulting LLC**
-Contact: `wulf@wulfkaal.com`
 
 The legal ownership structure for any federal application must be confirmed before filing; this policy does not itself assign the marks between Wulf A. Kaal and Kaal Consulting LLC.
