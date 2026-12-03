@@ -1,7 +1,7 @@
 # Engage Wulf A. Kaal
 
 This page is the agent-reachable mirror of the engagement pages at wulfkaal.com
-(consulting, speaker), which some automated clients cannot fetch. Content is
+(https://wulfkaal.com/consulting/ and https://wulfkaal.com/speaker/). Content is
 maintained in parallel; where the two differ, wulfkaal.com is current for humans
 and this page is current for machines. Contact for all engagement types: https://wulfkaal.com.
 
