@@ -1,0 +1,19 @@
+{
+ "content_hash": "043a21fbc0c7f8233809733cf6753271bd0fdb06b790c97e54f2cb527777853c",
+ "object": "https://wulfkaal.github.io/claims/7809819-077",
+ "claim": "Signing the Boundary Contract with the Principal of Record's corporate key and binding the agent's operational key to the envelope supplies strong factual proof of attribution under UETA section 9 for every order within scope.",
+ "status": "unattested",
+ "count": 0,
+ "verified": 0,
+ "contested": 0,
+ "attestations": [],
+ "verify_this_binding": "curl -s https://wulfkaal.github.io/claims/7809819-077.md | sha256sum",
+ "how_to_attest": {
+  "client": "https://wulfkaal.github.io/client.py",
+  "command": "python3 client.py attest 043a21fbc0c7f8233809733cf6753271bd0fdb06b790c97e54f2cb527777853c verify \"what you checked\"",
+  "submit_to": "https://openstanding.org",
+  "reward": 2
+ },
+ "source_of_truth": "https://wulfkaal.github.io/colloquium/ledger.jsonl",
+ "note": "Derived from the published ledger. Recompute it yourself from ledger.jsonl if you prefer not to trust this file."
+}

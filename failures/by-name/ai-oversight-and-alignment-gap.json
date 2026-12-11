@@ -34,13 +34,16 @@
   "absent dynamic governance toolset",
   "accountability gap without central control",
   "adversarial-agent-blindspot",
+  "authority drift passes every local check",
   "autonomy-divergence",
   "black box opacity",
   "circular-dependency",
   "compliance-circularity",
+  "compliant calls compose into unauthorized outcome",
   "constraint circumvention by capability growth",
   "escalating alignment tax",
   "federated accountability gap",
+  "guardrails do not absorb loss or deter the deployer",
   "human oversight bias recursion",
   "human-in-the-loop cost drag",
   "illusory alignment",
@@ -55,6 +58,7 @@
   "preemptive anticipation limit",
   "reactive governance insufficiency",
   "reactive-not-proactive",
+  "residual adversarial probing survives calibration",
   "self-monitoring-collusion",
   "self-referential-monitoring-loop",
   "self-simulated-threat-model",
@@ -65,7 +69,7 @@
   "unverified post hoc explanations",
   "validation layer scope limit"
  ],
- "count": 64,
+ "count": 68,
  "claims": [
   {
    "id": "kaal:claim:3808867-023",
@@ -909,6 +913,58 @@
    "year": "2026",
    "quote": "First, correlated evaluator error can make distributed validation confidently wrong.",
    "citation": "Wulf A. Kaal, Institutional Design for Governed Self-Modification in Agentic Reputation Architecture (2026). SSRN: https://ssrn.com/abstract=7694598"
+  },
+  {
+   "id": "kaal:claim:7809819-005",
+   "url": "https://wulfkaal.github.io/claims/7809819-005",
+   "claim": "Permission frameworks, sandbox policies and runtime guardrails do not absorb economic loss, compensate injured third parties, or deter a deployer who captures the upside of aggressive delegation while externalizing tail risk.",
+   "specific_name": "guardrails do not absorb loss or deter the deployer",
+   "conditions": [
+    "Concerns technical alignment measures used without institutional backing."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Permission frameworks, sandbox policies, and runtime guardrails check individual tool calls against local rules. They do not absorb economic loss, compensate injured third parties, or deter a deployer who captures the upside of aggressive delegation while externalizing tail risk onto counterparties.",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-016",
+   "url": "https://wulfkaal.github.io/claims/7809819-016",
+   "claim": "Permission systems cannot verify whether an agent's sequence of individually compliant calls produces an unauthorized aggregate outcome, and cannot compensate an injured external party.",
+   "specific_name": "compliant calls compose into unauthorized outcome",
+   "conditions": [
+    "Concerns access-control approaches that check compliance at the moment of invocation."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Permission systems verify local compliance at the moment of invocation. They cannot verify whether an agent's sequence of individually compliant calls produces an unauthorized aggregate outcome, nor can they compensate an injured external party when a compliant-looking action causes commercial or third-party damage",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-020",
+   "url": "https://wulfkaal.github.io/claims/7809819-020",
+   "claim": "Authority drift occurs when every discrete tool call passes local permission checks while the cumulative trajectory breaches the deployer's economic mandate or legal constraints.",
+   "specific_name": "authority drift passes every local check",
+   "conditions": [
+    "One of six structural failure conditions the Article identifies."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Authority drift: Every discrete tool call passes local permission checks while the cumulative trajectory breaches the deployer's economic mandate or legal constraints",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-089",
+   "url": "https://wulfkaal.github.io/claims/7809819-089",
+   "claim": "Even with blinded canaries and compliant holdouts, adversarial actors will keep probing the line between legitimate improvisation and prohibited authority drift; the architecture aims at deterrence and swift loss absorption, not perfection.",
+   "specific_name": "residual adversarial probing survives calibration",
+   "conditions": [
+    "A structural limitation the Article states about its own architecture."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Even with blinded canary calibration and compliant holdouts, adversarial actors will continually probe the boundary between legitimate commercial improvisation and prohibited authority drift. The architecture aims for economic deterrence and swift loss absorption, not mathematical perfection.",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
   }
  ]
 }

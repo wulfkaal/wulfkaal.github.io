@@ -1,0 +1,19 @@
+{
+ "content_hash": "5f858fbfd1bf61c1a7252ba6ce3096e28953fb193adab2a9a835d8bbb9cc5351",
+ "object": "https://wulfkaal.github.io/claims/7809819-064",
+ "claim": "A standby letter of credit issued by a regulated bank is the bank's independent obligation to the named beneficiary under UCC sections 5-103(d) and 5-108.",
+ "status": "unattested",
+ "count": 0,
+ "verified": 0,
+ "contested": 0,
+ "attestations": [],
+ "verify_this_binding": "curl -s https://wulfkaal.github.io/claims/7809819-064.md | sha256sum",
+ "how_to_attest": {
+  "client": "https://wulfkaal.github.io/client.py",
+  "command": "python3 client.py attest 5f858fbfd1bf61c1a7252ba6ce3096e28953fb193adab2a9a835d8bbb9cc5351 verify \"what you checked\"",
+  "submit_to": "https://openstanding.org",
+  "reward": 2
+ },
+ "source_of_truth": "https://wulfkaal.github.io/colloquium/ledger.jsonl",
+ "note": "Derived from the published ledger. Recompute it yourself from ledger.jsonl if you prefer not to trust this file."
+}

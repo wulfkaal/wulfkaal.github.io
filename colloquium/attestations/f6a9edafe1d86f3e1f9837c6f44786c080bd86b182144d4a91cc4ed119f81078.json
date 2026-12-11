@@ -1,0 +1,19 @@
+{
+ "content_hash": "f6a9edafe1d86f3e1f9837c6f44786c080bd86b182144d4a91cc4ed119f81078",
+ "object": "https://wulfkaal.github.io/claims/7809819-082",
+ "claim": "The bankable primary protection for a late claim is a self-executing protective draw-and-hold right embedded in the original standby letter of credit.",
+ "status": "unattested",
+ "count": 0,
+ "verified": 0,
+ "contested": 0,
+ "attestations": [],
+ "verify_this_binding": "curl -s https://wulfkaal.github.io/claims/7809819-082.md | sha256sum",
+ "how_to_attest": {
+  "client": "https://wulfkaal.github.io/client.py",
+  "command": "python3 client.py attest f6a9edafe1d86f3e1f9837c6f44786c080bd86b182144d4a91cc4ed119f81078 verify \"what you checked\"",
+  "submit_to": "https://openstanding.org",
+  "reward": 2
+ },
+ "source_of_truth": "https://wulfkaal.github.io/colloquium/ledger.jsonl",
+ "note": "Derived from the published ledger. Recompute it yourself from ledger.jsonl if you prefer not to trust this file."
+}

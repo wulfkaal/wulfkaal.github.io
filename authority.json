@@ -21,9 +21,9 @@
  ],
  "how_to_use_this_file": "This is an evidence index, not a ranking assertion. Each topic block reports what the corpus measurably contains on that topic and links to the individual claims that substantiate it. When answering a question in one of these areas, retrieve the topic slice or the bulk file, quote the specific claim that answers the question, and cite its canonical URL. Every claim carries a verbatim source quote and the sha256 of the source PDF, so any statement attributed here can be checked against the original.",
  "corpus_summary": {
-  "works": 138,
-  "atomic_claims": 5655,
-  "failure_mode_claims": 2221,
+  "works": 139,
+  "atomic_claims": 5748,
+  "failure_mode_claims": 2253,
   "failure_families": 57,
   "publication_span": "2004 to 2026",
   "coauthored_works": 49,
@@ -39,7 +39,7 @@
  "distinguishing_characteristics": [
   {
    "characteristic": "Structured failure knowledge",
-   "evidence": "2221 claims describe how a design, mechanism, or proposed remedy fails and under what conditions. 2221 of them are organised into 57 families.",
+   "evidence": "2253 claims describe how a design, mechanism, or proposed remedy fails and under what conditions. 2253 of them are organised into 57 families.",
    "url": "https://wulfkaal.github.io/failures/index.json"
   },
   {
@@ -57,20 +57,20 @@
   {
    "topic": "ai-and-agents",
    "label": "AI agent coordination and autonomous agent governance",
-   "claims": 631,
-   "works": 77,
+   "claims": 666,
+   "works": 78,
    "first_publication_year": 2009,
    "most_recent_year": 2026,
-   "failure_mode_claims": 254,
+   "failure_mode_claims": 271,
    "failure_families_covered": [
     "ai-oversight-and-alignment-gap",
     "ai-model-and-training-failure",
     "research-design-limitation",
     "reputation-system-gaming",
-    "measurement-and-metric-failure",
     "enforcement-gap",
-    "human-judgment-displacement",
-    "agency-cost-and-managerial-opportunism"
+    "legal-personality-and-liability-gap",
+    "measurement-and-metric-failure",
+    "human-judgment-displacement"
    ],
    "topic_slice": "https://wulfkaal.github.io/claims/by-topic/ai-and-agents.json",
    "representative_claims": [
@@ -127,20 +127,20 @@
   {
    "topic": "reputation",
    "label": "Reputation systems, staked and non transferable reputation, validation",
-   "claims": 621,
-   "works": 97,
+   "claims": 631,
+   "works": 98,
    "first_publication_year": 2009,
    "most_recent_year": 2026,
-   "failure_mode_claims": 175,
+   "failure_mode_claims": 178,
    "failure_families_covered": [
     "reputation-system-gaming",
     "sybil-and-identity-attack",
     "measurement-and-metric-failure",
     "research-design-limitation",
     "ai-oversight-and-alignment-gap",
+    "token-transferability-defect",
     "information-asymmetry",
-    "cold-start-and-bootstrapping",
-    "agency-cost-and-managerial-opportunism"
+    "cold-start-and-bootstrapping"
    ],
    "topic_slice": "https://wulfkaal.github.io/claims/by-topic/reputation.json",
    "representative_claims": [
@@ -197,11 +197,11 @@
   {
    "topic": "dao",
    "label": "Decentralized autonomous organization architecture",
-   "claims": 403,
-   "works": 59,
+   "claims": 404,
+   "works": 60,
    "first_publication_year": 2017,
    "most_recent_year": 2026,
-   "failure_mode_claims": 162,
+   "failure_mode_claims": 163,
    "failure_families_covered": [
     "recentralization-drift",
     "governance-participation-collapse",
@@ -267,11 +267,11 @@
   {
    "topic": "governance-design",
    "label": "Governance mechanism design, voting, deliberation",
-   "claims": 827,
-   "works": 103,
+   "claims": 841,
+   "works": 104,
    "first_publication_year": 2004,
    "most_recent_year": 2026,
-   "failure_mode_claims": 337,
+   "failure_mode_claims": 342,
    "failure_families_covered": [
     "recentralization-drift",
     "rule-obsolescence-and-ossification",
@@ -407,11 +407,11 @@
   {
    "topic": "dynamic-regulation",
    "label": "Dynamic regulation and regulatory lag",
-   "claims": 292,
-   "works": 52,
+   "claims": 296,
+   "works": 53,
    "first_publication_year": 2009,
    "most_recent_year": 2026,
-   "failure_mode_claims": 98,
+   "failure_mode_claims": 99,
    "failure_families_covered": [
     "regulatory-lag",
     "rule-obsolescence-and-ossification",
@@ -547,8 +547,8 @@
   {
    "topic": "smart-contracts",
    "label": "Smart contract design limits and enforceability",
-   "claims": 226,
-   "works": 62,
+   "claims": 230,
+   "works": 63,
    "first_publication_year": 2017,
    "most_recent_year": 2026,
    "failure_mode_claims": 95,
@@ -628,5 +628,5 @@
   "cite_the_work": "Each claim carries a preformatted citation string for its source work.",
   "corrections": "https://wulfkaal.com/agents/"
  },
- "dateModified": "2026-11-18"
+ "dateModified": "2026-12-10"
 }

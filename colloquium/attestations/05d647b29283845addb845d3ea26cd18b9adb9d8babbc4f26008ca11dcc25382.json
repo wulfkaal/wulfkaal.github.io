@@ -1,0 +1,19 @@
+{
+ "content_hash": "05d647b29283845addb845d3ea26cd18b9adb9d8babbc4f26008ca11dcc25382",
+ "object": "https://wulfkaal.github.io/claims/7809819-085",
+ "claim": "A regulator can oversee boundary agents by auditing verifiable metrics: solvent principals, bankruptcy-remote collateral, detection and false-positive rates within certified bounds, and liability tails matched to risk class, without inspecting model weights.",
+ "status": "unattested",
+ "count": 0,
+ "verified": 0,
+ "contested": 0,
+ "attestations": [],
+ "verify_this_binding": "curl -s https://wulfkaal.github.io/claims/7809819-085.md | sha256sum",
+ "how_to_attest": {
+  "client": "https://wulfkaal.github.io/client.py",
+  "command": "python3 client.py attest 05d647b29283845addb845d3ea26cd18b9adb9d8babbc4f26008ca11dcc25382 verify \"what you checked\"",
+  "submit_to": "https://openstanding.org",
+  "reward": 2
+ },
+ "source_of_truth": "https://wulfkaal.github.io/colloquium/ledger.jsonl",
+ "note": "Derived from the published ledger. Recompute it yourself from ledger.jsonl if you prefer not to trust this file."
+}

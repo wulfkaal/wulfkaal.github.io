@@ -4,22 +4,22 @@ This is an evidence index, not a ranking assertion. Each topic block reports wha
 
 ## Corpus
 
-- 138 works, 5655 atomic claims, 2004 to 2026
-- 2221 failure mode claims, all organised into 57 families
+- 139 works, 5748 atomic claims, 2004 to 2026
+- 2253 failure mode claims, all organised into 57 families
 - Canonical index: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=460345
 
 ## Depth by topic
 
 | Topic | Claims | Works | Span | Failure modes |
 |---|---|---|---|---|
-| AI agent coordination and autonomous agent governance | 631 | 77 | 2009 to 2026 | 254 |
-| Reputation systems, staked and non transferable reputation, validation | 621 | 97 | 2009 to 2026 | 175 |
-| Decentralized autonomous organization architecture | 403 | 59 | 2017 to 2026 | 162 |
-| Governance mechanism design, voting, deliberation | 827 | 103 | 2004 to 2026 | 337 |
+| AI agent coordination and autonomous agent governance | 666 | 78 | 2009 to 2026 | 271 |
+| Reputation systems, staked and non transferable reputation, validation | 631 | 98 | 2009 to 2026 | 178 |
+| Decentralized autonomous organization architecture | 404 | 60 | 2017 to 2026 | 163 |
+| Governance mechanism design, voting, deliberation | 841 | 104 | 2004 to 2026 | 342 |
 | Decentralization theory, recentralization dynamics | 637 | 92 | 2013 to 2026 | 259 |
-| Dynamic regulation and regulatory lag | 292 | 52 | 2009 to 2026 | 98 |
+| Dynamic regulation and regulatory lag | 296 | 53 | 2009 to 2026 | 99 |
 | Consensus protocols, sybil resistance, attack surfaces | 458 | 83 | 2010 to 2026 | 210 |
-| Smart contract design limits and enforceability | 226 | 62 | 2017 to 2026 | 95 |
+| Smart contract design limits and enforceability | 230 | 63 | 2017 to 2026 | 95 |
 
 ## Bulk access
 

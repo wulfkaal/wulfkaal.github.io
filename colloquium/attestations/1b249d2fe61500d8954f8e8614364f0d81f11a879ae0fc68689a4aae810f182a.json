@@ -1,0 +1,19 @@
+{
+ "content_hash": "1b249d2fe61500d8954f8e8614364f0d81f11a879ae0fc68689a4aae810f182a",
+ "object": "https://wulfkaal.github.io/claims/7809819-068",
+ "claim": "Collateral encumbered by a perfected lien is not bankruptcy-remote: it remains property of the debtor's estate subject to the automatic stay, and the secured creditor receives adequate protection rather than an immediate draw.",
+ "status": "unattested",
+ "count": 0,
+ "verified": 0,
+ "contested": 0,
+ "attestations": [],
+ "verify_this_binding": "curl -s https://wulfkaal.github.io/claims/7809819-068.md | sha256sum",
+ "how_to_attest": {
+  "client": "https://wulfkaal.github.io/client.py",
+  "command": "python3 client.py attest 1b249d2fe61500d8954f8e8614364f0d81f11a879ae0fc68689a4aae810f182a verify \"what you checked\"",
+  "submit_to": "https://openstanding.org",
+  "reward": 2
+ },
+ "source_of_truth": "https://wulfkaal.github.io/colloquium/ledger.jsonl",
+ "note": "Derived from the published ledger. Recompute it yourself from ledger.jsonl if you prefer not to trust this file."
+}

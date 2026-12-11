@@ -1,9 +1,9 @@
 {
  "name": "Kaal Corpus Failure Mode Index",
  "description": "Claims describing how a design, mechanism, or remedy fails, and under what conditions. Each entry links to a claim record with a verbatim source quote and a citation string.",
- "count": 2221,
+ "count": 2253,
  "families": 57,
- "distinct_specific_names": 2188,
+ "distinct_specific_names": 2220,
  "bulk": "https://wulfkaal.github.io/claims/all.jsonl",
  "modes": [
   {
@@ -48,7 +48,7 @@
   },
   {
    "failure_family": "regulatory-lag",
-   "count": 102,
+   "count": 103,
    "url": "https://wulfkaal.github.io/failures/by-name/regulatory-lag.json",
    "specific_names": [
     "APA rulemaking drag",
@@ -88,7 +88,7 @@
   },
   {
    "failure_family": "enforcement-gap",
-   "count": 89,
+   "count": 94,
    "url": "https://wulfkaal.github.io/failures/by-name/enforcement-gap.json",
    "specific_names": [
     "Agent Exposure Caps Out And Under-Deters Large Harm",
@@ -105,6 +105,46 @@
     "Instrument-specific rule misses strategy-level risk"
    ],
    "example": "The quality problems in Delaware adjudication mean it is not a foregone conclusion that the bundled product of statutes plus specialized courts leads to optimal results."
+  },
+  {
+   "failure_family": "ai-oversight-and-alignment-gap",
+   "count": 68,
+   "url": "https://wulfkaal.github.io/failures/by-name/ai-oversight-and-alignment-gap.json",
+   "specific_names": [
+    "AI Labeler Has Nothing to Lose",
+    "AI-Governance Vacuum",
+    "Adversarial feedback provider incentives",
+    "Agent-Executed Attack in Nascent Form",
+    "Algorithmic Collusion",
+    "Algorithmic Collusion Risk",
+    "Capital Formation Outpaces AI Governance",
+    "Closed model opacity",
+    "Compound RLHF failure",
+    "Correlated Evaluator Error Yields Confident Wrongness",
+    "Explainable RL immaturity",
+    "Extension Altering The Kernel Voids The Theorem"
+   ],
+   "example": "The conveniences and benefits of centralized algorithmic automation carry risks to humanity that cannot be fully quantified, and decentralized systems can counteract those downsides and threats."
+  },
+  {
+   "failure_family": "staking-and-incentive-misalignment",
+   "count": 66,
+   "url": "https://wulfkaal.github.io/failures/by-name/staking-and-incentive-misalignment.json",
+   "specific_names": [
+    "Asymmetric Payoff for Net Negative Ventures",
+    "Bounty Crowding Reduces Protection",
+    "Capacity Frontier Contraction Under Escrow",
+    "Captive Stake Mints No Hostage",
+    "DAO extinction by fee loss",
+    "False Freeze Taxes Honest Release",
+    "Fungible Principal Is Not the Deterrent",
+    "Generation not internalized",
+    "Incentive Duality Failure",
+    "Monodimensional gamification",
+    "Negative Marginal Capacity of Refundable Principal",
+    "No Escape Hatch for the Release-Clock Wedge"
+   ],
+   "example": "Compensating arbitrators by the number of cases they hear gives litigants a substantial role in shaping the system but may yield decisions so eager to please all parties that they lack decisiveness, sound reasoning and value as precedent."
   },
   {
    "failure_family": "measurement-and-metric-failure",
@@ -127,48 +167,8 @@
    "example": "Regulating on the basis of retailization would not currently be justifiable, because retailization cannot be quantified with any degree of certainty and regulation premised on speculation without proof or data validation would probably produce inadequate results."
   },
   {
-   "failure_family": "staking-and-incentive-misalignment",
-   "count": 64,
-   "url": "https://wulfkaal.github.io/failures/by-name/staking-and-incentive-misalignment.json",
-   "specific_names": [
-    "Asymmetric Payoff for Net Negative Ventures",
-    "Bounty Crowding Reduces Protection",
-    "Capacity Frontier Contraction Under Escrow",
-    "Captive Stake Mints No Hostage",
-    "DAO extinction by fee loss",
-    "False Freeze Taxes Honest Release",
-    "Fungible Principal Is Not the Deterrent",
-    "Generation not internalized",
-    "Incentive Duality Failure",
-    "Monodimensional gamification",
-    "Negative Marginal Capacity of Refundable Principal",
-    "No Escape Hatch for the Release-Clock Wedge"
-   ],
-   "example": "Compensating arbitrators by the number of cases they hear gives litigants a substantial role in shaping the system but may yield decisions so eager to please all parties that they lack decisiveness, sound reasoning and value as precedent."
-  },
-  {
-   "failure_family": "ai-oversight-and-alignment-gap",
-   "count": 64,
-   "url": "https://wulfkaal.github.io/failures/by-name/ai-oversight-and-alignment-gap.json",
-   "specific_names": [
-    "AI Labeler Has Nothing to Lose",
-    "AI-Governance Vacuum",
-    "Adversarial feedback provider incentives",
-    "Agent-Executed Attack in Nascent Form",
-    "Algorithmic Collusion",
-    "Algorithmic Collusion Risk",
-    "Capital Formation Outpaces AI Governance",
-    "Closed model opacity",
-    "Compound RLHF failure",
-    "Correlated Evaluator Error Yields Confident Wrongness",
-    "Explainable RL immaturity",
-    "Extension Altering The Kernel Voids The Theorem"
-   ],
-   "example": "The conveniences and benefits of centralized algorithmic automation carry risks to humanity that cannot be fully quantified, and decentralized systems can counteract those downsides and threats."
-  },
-  {
    "failure_family": "reputation-system-gaming",
-   "count": 63,
+   "count": 64,
    "url": "https://wulfkaal.github.io/failures/by-name/reputation-system-gaming.json",
    "specific_names": [
     "Absent reputation layer",
@@ -208,7 +208,7 @@
   },
   {
    "failure_family": "collective-action-and-coordination-failure",
-   "count": 55,
+   "count": 56,
    "url": "https://wulfkaal.github.io/failures/by-name/collective-action-and-coordination-failure.json",
    "specific_names": [
     "Absent generation layer",
@@ -287,6 +287,26 @@
    "example": "The SEC has not standardized the disclosures required in Form PF, and there is evidence that Form PF requirements rest on an inconsistent use of industry terms, which can in turn produce inconsistent and contradictory data reporting."
   },
   {
+   "failure_family": "adoption-and-usability-barrier",
+   "count": 45,
+   "url": "https://wulfkaal.github.io/failures/by-name/adoption-and-usability-barrier.json",
+   "specific_names": [
+    "Analog Habit Persistence",
+    "CBDC Threat Misreading",
+    "Certainty Craving Dogmatism",
+    "Constitutional adoption barrier",
+    "Curricular lag in law schools",
+    "Curriculum Adaptation Lag",
+    "Design Only Adoption Fallacy",
+    "General solicitation nonadoption",
+    "Ideological Noncooperation of the Crypto Community",
+    "Interface driven earnings loss",
+    "Knowledge transmission model obsolescence",
+    "Missing Requester Interfaces"
+   ],
+   "example": "Arbitration of corporate governance disputes has not emerged in the United States because arbitration is at best the next best alternative to Delaware, and a second place finish does not justify the investment needed to design a workable arbitration framework."
+  },
+  {
    "failure_family": "definitional-ambiguity",
    "count": 45,
    "url": "https://wulfkaal.github.io/failures/by-name/definitional-ambiguity.json",
@@ -305,26 +325,6 @@
     "Language Cannot Describe Reality"
    ],
    "example": "Law generally declines to adopt a general principle barring managers from incurring risk above a defined standard because such a standard is hard to define; corporate law instead insulates managers' risk decisions through the business judgment rule."
-  },
-  {
-   "failure_family": "adoption-and-usability-barrier",
-   "count": 44,
-   "url": "https://wulfkaal.github.io/failures/by-name/adoption-and-usability-barrier.json",
-   "specific_names": [
-    "Analog Habit Persistence",
-    "CBDC Threat Misreading",
-    "Certainty Craving Dogmatism",
-    "Constitutional adoption barrier",
-    "Curricular lag in law schools",
-    "Curriculum Adaptation Lag",
-    "Design Only Adoption Fallacy",
-    "General solicitation nonadoption",
-    "Ideological Noncooperation of the Crypto Community",
-    "Interface driven earnings loss",
-    "Knowledge transmission model obsolescence",
-    "Missing Requester Interfaces"
-   ],
-   "example": "Arbitration of corporate governance disputes has not emerged in the United States because arbitration is at best the next best alternative to Delaware, and a second place finish does not justify the investment needed to design a workable arbitration framework."
   },
   {
    "failure_family": "ai-model-and-training-failure",
@@ -405,6 +405,26 @@
     "Regulatory uncertainty drag"
    ],
    "example": "Limiting the use of hard-to-value assets and complex financial products is very unlikely to have positive effects, because the implicit inhibition of financial innovation would probably limit investors' use of hedging products and interfere with economic expansion."
+  },
+  {
+   "failure_family": "legal-personality-and-liability-gap",
+   "count": 41,
+   "url": "https://wulfkaal.github.io/failures/by-name/legal-personality-and-liability-gap.json",
+   "specific_names": [
+    "AI liability gap",
+    "AI liability gap from absent legal personality",
+    "Contractual remedy cap fails in tort",
+    "Court-imposed entity form",
+    "DAO accountability gap",
+    "Earnings Passing To An Operator Restore The Principal",
+    "No Recourse for Flawed Reviews",
+    "No client recourse",
+    "Personhood Fictions Invite Abuse And Incoherence",
+    "Unenforceability of smart contracts under existing contract law",
+    "Unlimited joint and several DAO liability",
+    "Unlimited partner liability"
+   ],
+   "example": "Because artificial intelligence is not recognized as a subject of law in national or international law, it has no legal personality and therefore cannot be personally liable for damages it causes."
   },
   {
    "failure_family": "supervisory-capacity-gap",
@@ -507,6 +527,26 @@
    "example": "The German ABCP conduit model, which financed long term American mortgage loans with short term paper and pocketed the spread, was profitable only for as long as new buyers for the short term paper could be found, so the model collapsed the moment institutional buyers withdrew."
   },
   {
+   "failure_family": "jurisdictional-conflict",
+   "count": 36,
+   "url": "https://wulfkaal.github.io/failures/by-name/jurisdictional-conflict.json",
+   "specific_names": [
+    "Domicile-less funds and jurisdictional indeterminacy",
+    "Jurisdictional Tax Assertion Drag",
+    "Jurisdictional non-capture",
+    "Limits of unilateral AI regulation",
+    "Mutual recognition collapses national buffer discretion",
+    "National bridge bank residency requirement conflicts with EU law",
+    "National-only crisis measures cannot reach cross-border operations",
+    "Territorial Integrity Constraint",
+    "Uncoordinated cross-border resolution of a single SIFI",
+    "anonymity-voids-personal-jurisdiction",
+    "autonomy-defeats-jurisdiction",
+    "centralized regulation of a supranational market"
+   ],
+   "example": "Even if the ECJ has embraced the incorporation theory, Member States can still frustrate Type B regulatory competition through tax law, capital market law, listing requirements and other mechanisms, so the seat theory may retain de facto dominance."
+  },
+  {
    "failure_family": "cold-start-and-bootstrapping",
    "count": 36,
    "url": "https://wulfkaal.github.io/failures/by-name/cold-start-and-bootstrapping.json",
@@ -527,24 +567,24 @@
    "example": "The two sources that finance Delaware's bundled package, franchise taxes and legal fees for local counsel, might not be as lucrative for a European Member State, so the expensive package of statutes plus adjudication may have no viable funding model."
   },
   {
-   "failure_family": "legal-personality-and-liability-gap",
+   "failure_family": "compliance-cost-and-barrier-to-entry",
    "count": 36,
-   "url": "https://wulfkaal.github.io/failures/by-name/legal-personality-and-liability-gap.json",
+   "url": "https://wulfkaal.github.io/failures/by-name/compliance-cost-and-barrier-to-entry.json",
    "specific_names": [
-    "AI liability gap",
-    "AI liability gap from absent legal personality",
-    "Contractual remedy cap fails in tort",
-    "Court-imposed entity form",
-    "DAO accountability gap",
-    "Earnings Passing To An Operator Restore The Principal",
-    "No Recourse for Flawed Reviews",
-    "No client recourse",
-    "Personhood Fictions Invite Abuse And Incoherence",
-    "Unenforceability of smart contracts under existing contract law",
-    "Unlimited joint and several DAO liability",
-    "Unlimited partner liability"
+    "ATS compliance cost barrier",
+    "Best execution burden asymmetry",
+    "Clarification generates its own uncertainty and cost",
+    "Clarification generates uncertainty and cost",
+    "Compliance cost entry barrier",
+    "Compliance cost pass-through to investors",
+    "Disproportionate burden on smaller advisers",
+    "Formally identical rules with divergent practical burden",
+    "MiCA non-compliance exposure",
+    "Non-systemic banks pay for a fund they cannot draw on",
+    "Regressive compliance burden",
+    "Regulatory barriers to entry for small firms"
    ],
-   "example": "Because artificial intelligence is not recognized as a subject of law in national or international law, it has no legal personality and therefore cannot be personally liable for damages it causes."
+   "example": "Applying section 10(b) and Rule 10b-5 together with the fraud on the market theory substantially increases the potential liability of issuers and can lead to questionable results, which is why EU jurisdictions may not want that rule applied to their securities markets."
   },
   {
    "failure_family": "harmonization-and-standardization-failure",
@@ -565,46 +605,6 @@
     "One size fits all credit risk policy prescriptions"
    ],
    "example": "The Societas Europaea has drawn a less than enthusiastic initial reaction, plausibly because its rules are the product of years of negotiation and political compromise rather than a response to market forces."
-  },
-  {
-   "failure_family": "jurisdictional-conflict",
-   "count": 35,
-   "url": "https://wulfkaal.github.io/failures/by-name/jurisdictional-conflict.json",
-   "specific_names": [
-    "Domicile-less funds and jurisdictional indeterminacy",
-    "Jurisdictional Tax Assertion Drag",
-    "Jurisdictional non-capture",
-    "Limits of unilateral AI regulation",
-    "Mutual recognition collapses national buffer discretion",
-    "National bridge bank residency requirement conflicts with EU law",
-    "National-only crisis measures cannot reach cross-border operations",
-    "Territorial Integrity Constraint",
-    "Uncoordinated cross-border resolution of a single SIFI",
-    "anonymity-voids-personal-jurisdiction",
-    "autonomy-defeats-jurisdiction",
-    "centralized regulation of a supranational market"
-   ],
-   "example": "Even if the ECJ has embraced the incorporation theory, Member States can still frustrate Type B regulatory competition through tax law, capital market law, listing requirements and other mechanisms, so the seat theory may retain de facto dominance."
-  },
-  {
-   "failure_family": "compliance-cost-and-barrier-to-entry",
-   "count": 35,
-   "url": "https://wulfkaal.github.io/failures/by-name/compliance-cost-and-barrier-to-entry.json",
-   "specific_names": [
-    "ATS compliance cost barrier",
-    "Best execution burden asymmetry",
-    "Clarification generates its own uncertainty and cost",
-    "Clarification generates uncertainty and cost",
-    "Compliance cost entry barrier",
-    "Compliance cost pass-through to investors",
-    "Disproportionate burden on smaller advisers",
-    "Formally identical rules with divergent practical burden",
-    "MiCA non-compliance exposure",
-    "Non-systemic banks pay for a fund they cannot draw on",
-    "Regressive compliance burden",
-    "Regulatory barriers to entry for small firms"
-   ],
-   "example": "Applying section 10(b) and Rule 10b-5 together with the fraud on the market theory substantially increases the potential liability of issuers and can lead to questionable results, which is why EU jurisdictions may not want that rule applied to their securities markets."
   },
   {
    "failure_family": "smart-contract-rigidity",
@@ -688,7 +688,7 @@
   },
   {
    "failure_family": "sybil-and-identity-attack",
-   "count": 30,
+   "count": 31,
    "url": "https://wulfkaal.github.io/failures/by-name/sybil-and-identity-attack.json",
    "specific_names": [
     "Adaptive Sybil Dispersion Camouflage",
@@ -828,7 +828,7 @@
   },
   {
    "failure_family": "systemic-risk-transmission",
-   "count": 22,
+   "count": 23,
    "url": "https://wulfkaal.github.io/failures/by-name/systemic-risk-transmission.json",
    "specific_names": [
     "Bail-in raises and destabilizes bank funding",
@@ -865,6 +865,26 @@
     "Trigger metric manipulation and staleness"
    ],
    "example": "If conversion of contingent capital securities is triggered too early, before a real financial need for an equity injection exists, the expected financial impact of that injection may dissipate."
+  },
+  {
+   "failure_family": "custody-and-key-loss",
+   "count": 19,
+   "url": "https://wulfkaal.github.io/failures/by-name/custody-and-key-loss.json",
+   "specific_names": [
+    "Irrevocability of decentralized errors",
+    "Irrevocability of error under code-is-law",
+    "antecedent-debt pledge creates indirect preference",
+    "cold storage retrieval latency",
+    "combined custody and brokerage role",
+    "custody gap blocks institutional entry",
+    "encumbered vault collateral is not bankruptcy remote",
+    "escrow collateral stalls in stay litigation",
+    "exchange IOU substitution for asset ownership",
+    "exchange honeypot",
+    "hot wallet exposure",
+    "insolvency capture of posted agent collateral"
+   ],
+   "example": "In a truly decentralized system any mistake, such as a stolen or lost password or a programming bug, is permanent and irrevocable."
   },
   {
    "failure_family": "regulatory-capture-and-incumbent-advantage",
@@ -907,6 +927,46 @@
    "example": "Blockchain creates a data protection paradox: the technology itself offers strong privacy protection, yet storing blockchain data across a global network of nodes will often violate specific consumer protection rules and directives in individual jurisdictions."
   },
   {
+   "failure_family": "token-transferability-defect",
+   "count": 16,
+   "url": "https://wulfkaal.github.io/failures/by-name/token-transferability-defect.json",
+   "specific_names": [
+    "Capital reputation duality dilution",
+    "Forced RNFT Liquidation On Undersubscription",
+    "Fungible token governance as common failure denominator",
+    "Lockup versus token economic flexibility tradeoff",
+    "Reputation Exit Illiquidity",
+    "Transferable Agent Identity Token Sheds Its History",
+    "Transferable Registry Token Places No Exit Cost On A Holder",
+    "app-specific-token-lock-in",
+    "lockups erase the early liquidity advantage of ICOs",
+    "purchasable governance token attack surface",
+    "purchasable reputation destroys the competence signal",
+    "retroactive-restriction-on-nonconsenting-shares"
+   ],
+   "example": "Hardcoded lockup periods can protect token holders against supply side induced devaluation, but they also decrease the token economic flexibility the promoter team needs to raise additional funds, so the remedy trades investor protection against issuer financing capacity."
+  },
+  {
+   "failure_family": "moral-hazard-and-bailout-expectation",
+   "count": 15,
+   "url": "https://wulfkaal.github.io/failures/by-name/moral-hazard-and-bailout-expectation.json",
+   "specific_names": [
+    "Bail-out expectation removes the loss threat and skews risk incentives",
+    "Bailout expectation suppresses creditor monitoring",
+    "Prescriptive regime destabilization",
+    "Regulatory crowding out of private monitoring",
+    "anticipated-bailout-risk-shift",
+    "bailout-cost-externalization",
+    "governance-controls-ineffective-in-sifis",
+    "guarantee-induced-leverage",
+    "monitoring-neglect-through-reliance-on-design",
+    "moral-reasoning-crowd-out",
+    "retroactive-charge-legitimizes-bailout",
+    "risk-incentive-reinforcement"
+   ],
+   "example": "The incentive effects of corporate governance controls may not operate in systemically important financial institutions, because managers and owners who anticipate a bailout commitment adjust their risk preferences upward."
+  },
+  {
    "failure_family": "transition-and-migration-risk",
    "count": 15,
    "url": "https://wulfkaal.github.io/failures/by-name/transition-and-migration-risk.json",
@@ -945,26 +1005,6 @@
     "perpetual-chain-contention"
    ],
    "example": "The current legal and administrative processes that support private equity are time consuming, expensive, lack transparency, and involve lengthy, duplicative, and fragmented investment and administrative processes."
-  },
-  {
-   "failure_family": "token-transferability-defect",
-   "count": 15,
-   "url": "https://wulfkaal.github.io/failures/by-name/token-transferability-defect.json",
-   "specific_names": [
-    "Capital reputation duality dilution",
-    "Forced RNFT Liquidation On Undersubscription",
-    "Fungible token governance as common failure denominator",
-    "Lockup versus token economic flexibility tradeoff",
-    "Reputation Exit Illiquidity",
-    "Transferable Agent Identity Token Sheds Its History",
-    "Transferable Registry Token Places No Exit Cost On A Holder",
-    "app-specific-token-lock-in",
-    "lockups erase the early liquidity advantage of ICOs",
-    "purchasable governance token attack surface",
-    "retroactive-restriction-on-nonconsenting-shares",
-    "traceability breakdown at the smelting stage"
-   ],
-   "example": "Hardcoded lockup periods can protect token holders against supply side induced devaluation, but they also decrease the token economic flexibility the promoter team needs to raise additional funds, so the remedy trades investor protection against issuer financing capacity."
   },
   {
    "failure_family": "short-termism",
@@ -1025,46 +1065,6 @@
     "unverifiable-code-behavior"
    ],
    "example": "The DAO failed because of fundamental flaws in its own code, which allowed hackers to move one third of its funds to a subsidiary account, showing that governance built entirely on smart contracts inherits the defects of its code."
-  },
-  {
-   "failure_family": "custody-and-key-loss",
-   "count": 14,
-   "url": "https://wulfkaal.github.io/failures/by-name/custody-and-key-loss.json",
-   "specific_names": [
-    "Irrevocability of decentralized errors",
-    "Irrevocability of error under code-is-law",
-    "cold storage retrieval latency",
-    "combined custody and brokerage role",
-    "custody gap blocks institutional entry",
-    "exchange IOU substitution for asset ownership",
-    "exchange honeypot",
-    "hot wallet exposure",
-    "irrecoverable private key loss",
-    "no written loss allocation policy",
-    "ownership surrender as price of access",
-    "single agent key person risk"
-   ],
-   "example": "In a truly decentralized system any mistake, such as a stolen or lost password or a programming bug, is permanent and irrevocable."
-  },
-  {
-   "failure_family": "moral-hazard-and-bailout-expectation",
-   "count": 13,
-   "url": "https://wulfkaal.github.io/failures/by-name/moral-hazard-and-bailout-expectation.json",
-   "specific_names": [
-    "Bail-out expectation removes the loss threat and skews risk incentives",
-    "Bailout expectation suppresses creditor monitoring",
-    "Prescriptive regime destabilization",
-    "Regulatory crowding out of private monitoring",
-    "anticipated-bailout-risk-shift",
-    "bailout-cost-externalization",
-    "governance-controls-ineffective-in-sifis",
-    "guarantee-induced-leverage",
-    "monitoring-neglect-through-reliance-on-design",
-    "moral-reasoning-crowd-out",
-    "retroactive-charge-legitimizes-bailout",
-    "risk-incentive-reinforcement"
-   ],
-   "example": "The incentive effects of corporate governance controls may not operate in systemically important financial institutions, because managers and owners who anticipate a bailout commitment adjust their risk preferences upward."
   },
   {
    "failure_family": "provenance-and-audit-integrity",
@@ -32447,6 +32447,461 @@
     "empirical-evidence",
     "research-methods",
     "blockchain"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-001",
+   "url": "https://wulfkaal.github.io/claims/7809819-001",
+   "family": "legal-personality-and-liability-gap",
+   "name": "unreachable software actor defeats existing doctrine",
+   "claim": "Existing legal doctrines and technical guardrails fail when autonomous agents cause real-world loss, because software cannot be imprisoned, owns no attachable assets, and can be discarded and redeployed at near-zero cost.",
+   "conditions": [
+    "Concerns autonomous software agents acting under current legal and technical arrangements."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-002",
+   "url": "https://wulfkaal.github.io/claims/7809819-002",
+   "family": "legal-personality-and-liability-gap",
+   "name": "personhood and prompt controls leave losses uncompensated",
+   "claim": "Granting legal personhood to software creates judgment-proof actors, and prompt-level controls cannot compensate injured counterparties or stop gradual authority drift.",
+   "conditions": [
+    "Concerns personhood without attached solvency and controls that operate only at the prompt level."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-005",
+   "url": "https://wulfkaal.github.io/claims/7809819-005",
+   "family": "ai-oversight-and-alignment-gap",
+   "name": "guardrails do not absorb loss or deter the deployer",
+   "claim": "Permission frameworks, sandbox policies and runtime guardrails do not absorb economic loss, compensate injured third parties, or deter a deployer who captures the upside of aggressive delegation while externalizing tail risk.",
+   "conditions": [
+    "Concerns technical alignment measures used without institutional backing."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-012",
+   "url": "https://wulfkaal.github.io/claims/7809819-012",
+   "family": "legal-personality-and-liability-gap",
+   "name": "agency doctrine forces all-or-nothing authorization",
+   "claim": "Classical agency doctrine forces courts into a poor binary when an agent improvises: either the deployer authorized everything the model produced, which chills adoption, or nothing outside an explicit script, which shifts every loss onto the counterparty.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Applies to generative agents that synthesize action sequences rather than execute fixed instructions."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-013",
+   "url": "https://wulfkaal.github.io/claims/7809819-013",
+   "family": "legal-personality-and-liability-gap",
+   "name": "agent personhood yields a judgment-proof defendant",
+   "claim": "Granting legal personhood to a software instance without mandatory capitalization and human-reachable governance gives counterparties a named defendant with no attachable assets.",
+   "conditions": [
+    "Concerns standalone agent personhood proposals modeled on corporate charters or LLCs."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-015",
+   "url": "https://wulfkaal.github.io/claims/7809819-015",
+   "family": "enforcement-gap",
+   "name": "ex post litigation too slow for machine-speed loss",
+   "claim": "Ex post litigation latency cannot discipline machine-speed execution, because loss compounds across thousands of downstream transactions before litigation resolves who controlled which layer of an agentic stack.",
+   "conditions": [
+    "Concerns tort and warranty regimes applied to multi-model agentic stacks."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-016",
+   "url": "https://wulfkaal.github.io/claims/7809819-016",
+   "family": "ai-oversight-and-alignment-gap",
+   "name": "compliant calls compose into unauthorized outcome",
+   "claim": "Permission systems cannot verify whether an agent's sequence of individually compliant calls produces an unauthorized aggregate outcome, and cannot compensate an injured external party.",
+   "conditions": [
+    "Concerns access-control approaches that check compliance at the moment of invocation."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-018",
+   "url": "https://wulfkaal.github.io/claims/7809819-018",
+   "family": "legal-personality-and-liability-gap",
+   "name": "orphaned execution without a solvent principal",
+   "claim": "Orphaned execution occurs when an agent transacts across the boundary without a verified, solvent legal principal bound to answer for its commitments.",
+   "conditions": [
+    "One of six structural failure conditions the Article identifies."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "law-and-legal-systems"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-019",
+   "url": "https://wulfkaal.github.io/claims/7809819-019",
+   "family": "sybil-and-identity-attack",
+   "name": "costless identity reset severs history from consequence",
+   "claim": "Costless identity reset lets a deployer discard an agent instance whose conduct produced losses and spawn a fresh identifier at near-zero cost, severing history from consequence.",
+   "conditions": [
+    "One of six structural failure conditions the Article identifies."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "reputation"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-020",
+   "url": "https://wulfkaal.github.io/claims/7809819-020",
+   "family": "ai-oversight-and-alignment-gap",
+   "name": "authority drift passes every local check",
+   "claim": "Authority drift occurs when every discrete tool call passes local permission checks while the cumulative trajectory breaches the deployer's economic mandate or legal constraints.",
+   "conditions": [
+    "One of six structural failure conditions the Article identifies."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-021",
+   "url": "https://wulfkaal.github.io/claims/7809819-021",
+   "family": "enforcement-gap",
+   "name": "verification latency makes remedies uncollectible",
+   "claim": "Agents execute and settle faster than counterparties or courts can audit compliance, which turns ex post remedies into uncollectible claims.",
+   "conditions": [
+    "One of six structural failure conditions the Article identifies."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "law-and-legal-systems"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-022",
+   "url": "https://wulfkaal.github.io/claims/7809819-022",
+   "family": "moral-hazard-and-bailout-expectation",
+   "name": "unstaked monitors drift to rubber-stamping",
+   "claim": "Monitors that evaluate compliance ex post without staked consequence drift toward rubber-stamping.",
+   "conditions": [
+    "One of six structural failure conditions the Article identifies.",
+    "Applies to human or automated monitors without stake."
+   ],
+   "topics": [
+    "governance-design",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-023",
+   "url": "https://wulfkaal.github.io/claims/7809819-023",
+   "family": "custody-and-key-loss",
+   "name": "insolvency capture of posted agent collateral",
+   "claim": "Poorly structured custody of posted collateral exposes it to estate-property disputes under 11 U.S.C. section 541(a) and delays counterparty recovery under the automatic stay of section 362(a).",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Applies when the party posting collateral becomes a bankruptcy debtor."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-026",
+   "url": "https://wulfkaal.github.io/claims/7809819-026",
+   "family": "collective-action-and-coordination-failure",
+   "name": "early DAO governance failed against attack and paralysis",
+   "claim": "Early decentralized architectures solved programmable value transfer and capital formation but failed to build durable governance against agent-executed attacks, coordination paralysis, and alignment drift.",
+   "conditions": [
+    "Reported from the author's empirical study of decentralized autonomous organizations."
+   ],
+   "topics": [
+    "dao",
+    "governance-design"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-027",
+   "url": "https://wulfkaal.github.io/claims/7809819-027",
+   "family": "token-transferability-defect",
+   "name": "purchasable reputation destroys the competence signal",
+   "claim": "Reputation must be non-transferable, because if it can be bought or borrowed, capital-rich but competence-poor actors can purchase standing and destroy the signal.",
+   "conditions": [
+    "Applies to capability-scoped reputation records used as agent identity."
+   ],
+   "topics": [
+    "reputation",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-039",
+   "url": "https://wulfkaal.github.io/claims/7809819-039",
+   "family": "compliance-cost-and-barrier-to-entry",
+   "name": "unanchored agents distrusted in favor of incumbents",
+   "claim": "The unregulated status quo is itself a barrier to entry, because without portable verification and standardized collateral rational counterparties refuse unanchored agents and trust only large branded platforms.",
+   "conditions": [
+    "Concerns small deployers competing against incumbents with deep balance sheets."
+   ],
+   "topics": [
+    "economics",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-051",
+   "url": "https://wulfkaal.github.io/claims/7809819-051",
+   "family": "staking-and-incentive-misalignment",
+   "name": "slashing design ignores false-positive error",
+   "claim": "Slashing models that ignore false-positive error are structurally flawed, because as the false-positive rate rises toward the detection rate the required sanction escalates sharply.",
+   "conditions": [
+    "Conditional on the Article's two-channel detection and sanction model."
+   ],
+   "topics": [
+    "economics",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-052",
+   "url": "https://wulfkaal.github.io/claims/7809819-052",
+   "family": "staking-and-incentive-misalignment",
+   "name": "false positives price honest businesses out",
+   "claim": "In the Article's worked example, degrading the false-positive rate to 0.40 raises the required sanction to $90,000, nearly doubling the required exposure and pricing honest businesses out of the boundary.",
+   "conditions": [
+    "Conditional on the Article's two-channel detection and sanction model.",
+    "Worked example with G = $50,000, exterior transfer of $10,000 and detection probability 0.90; the comparison case has a false-positive rate of 0.05. Illustrative, not measured."
+   ],
+   "topics": [
+    "economics",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-053",
+   "url": "https://wulfkaal.github.io/claims/7809819-053",
+   "family": "reputation-system-gaming",
+   "name": "distinguishable canaries are gamed",
+   "claim": "If an agent or validation pool can distinguish canary probes from live traffic by timing, counterparty metadata, order size or prompt structure, it will behave honestly on canaries and defect on live orders.",
+   "conditions": [
+    "Applies to detection-rate measurement through seeded canary failures."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "governance-design"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-057",
+   "url": "https://wulfkaal.github.io/claims/7809819-057",
+   "family": "moral-hazard-and-bailout-expectation",
+   "name": "rubber-stamping pool destroys deterrence",
+   "claim": "A validation pool that rubber-stamps defective work or over-penalizes compliant work destroys the deterrence condition from the inside.",
+   "conditions": [
+    "Describes the Boundary Architecture proposed in the Article; a design proposal, not an enacted or empirically tested system."
+   ],
+   "topics": [
+    "governance-design",
+    "reputation"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-060",
+   "url": "https://wulfkaal.github.io/claims/7809819-060",
+   "family": "adoption-and-usability-barrier",
+   "name": "immobilized collateral deters legitimate deployment",
+   "claim": "Deterrence fails commercially if collateral requirements immobilize so much working capital that legitimate businesses refuse to deploy boundary agents.",
+   "conditions": [
+    "Describes the Boundary Architecture proposed in the Article; a design proposal, not an enacted or empirically tested system."
+   ],
+   "topics": [
+    "economics",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-063",
+   "url": "https://wulfkaal.github.io/claims/7809819-063",
+   "family": "custody-and-key-loss",
+   "name": "escrow collateral stalls in stay litigation",
+   "claim": "Simple third-party escrow is unsuitable for high-exposure boundary envelopes, because estate challenges and stay disputes can add months of litigation delay even where courts eventually exclude the escrowed funds.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Courts are divided on what portion of escrowed funds enters the estate."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-066",
+   "url": "https://wulfkaal.github.io/claims/7809819-066",
+   "family": "custody-and-key-loss",
+   "name": "antecedent-debt pledge creates indirect preference",
+   "claim": "When a debtor pledges collateral to a bank to secure a letter of credit issued for an antecedent debt, the pledge creates an indirect preferential transfer recoverable from the beneficiary.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Reported from In re Compton; on rehearing recovery was limited to the collateral the bank actually foreclosed, capped by what the beneficiary received."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-067",
+   "url": "https://wulfkaal.github.io/claims/7809819-067",
+   "family": "custody-and-key-loss",
+   "name": "post-claim top-up reopens preference risk",
+   "claim": "Any post-claim collateral top-up, retroactive credit increase or new reimbursement pledge made after a claim accrues reopens indirect-preference risk.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Applies to collateral changes made after a claim accrues."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "risk-and-incentives"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-068",
+   "url": "https://wulfkaal.github.io/claims/7809819-068",
+   "family": "custody-and-key-loss",
+   "name": "encumbered vault collateral is not bankruptcy remote",
+   "claim": "Collateral encumbered by a perfected lien is not bankruptcy-remote: it remains property of the debtor's estate subject to the automatic stay, and the secured creditor receives adequate protection rather than an immediate draw.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "The Article applies the same conclusion to segregated on-chain vaults."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "defi"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-078",
+   "url": "https://wulfkaal.github.io/claims/7809819-078",
+   "family": "enforcement-gap",
+   "name": "attribution statutes leave bystanders without funded remedy",
+   "claim": "UETA and ESIGN govern contract formation and electronic records between transacting parties and do not supply a rapid, funded remedy for harm to a non-contracting bystander.",
+   "conditions": [
+    "Stated for United States law as the Article reads it."
+   ],
+   "topics": [
+    "law-and-legal-systems"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-079",
+   "url": "https://wulfkaal.github.io/claims/7809819-079",
+   "family": "enforcement-gap",
+   "name": "bystander bears proof and collection burden",
+   "claim": "Ordinary tort litigation leaves injured bystanders to prove fault across opaque model weights and to collect against an elusive or judgment-proof operator.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "The Article notes that bystanders already hold tort causes of action without contractual privity."
+   ],
+   "topics": [
+    "law-and-legal-systems",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-080",
+   "url": "https://wulfkaal.github.io/claims/7809819-080",
+   "family": "enforcement-gap",
+   "name": "unnamed bystander cannot draw on letter of credit",
+   "claim": "Only the named beneficiary or permitted transferee of a standby letter of credit may draw on it, so an unnamed bystander cannot draw directly.",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Reported from UCC Article 5."
+   ],
+   "topics": [
+    "law-and-legal-systems"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-084",
+   "url": "https://wulfkaal.github.io/claims/7809819-084",
+   "family": "regulatory-lag",
+   "name": "static rulemaking cannot pace agent capability",
+   "claim": "Static rulemaking cannot keep up with generative agent capability, while post-incident enforcement arrives too late.",
+   "conditions": [
+    "Concerns regulatory oversight of autonomous agents."
+   ],
+   "topics": [
+    "dynamic-regulation",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-086",
+   "url": "https://wulfkaal.github.io/claims/7809819-086",
+   "family": "systemic-risk-transmission",
+   "name": "shared compromised model correlates agent losses",
+   "claim": "Standby credit, surety bonds and validation pools absorb idiosyncratic failures but do not eliminate systemic correlation when many Principals of Record deploy the same compromised model or flawed tool.",
+   "conditions": [
+    "A structural limitation the Article states about its own architecture."
+   ],
+   "topics": [
+    "systemic-risk",
+    "ai-and-agents"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-088",
+   "url": "https://wulfkaal.github.io/claims/7809819-088",
+   "family": "jurisdictional-conflict",
+   "name": "divergent regimes impede cross-border agent enforcement",
+   "claim": "Cross-border boundary transactions face divergent insolvency regimes, varying recognition of electronic agents, and uneven enforcement of arbitral validation-pool awards.",
+   "conditions": [
+    "The Article's legal foundation is stated as coherent only inside the United States."
+   ],
+   "topics": [
+    "law-and-legal-systems"
+   ]
+  },
+  {
+   "id": "kaal:claim:7809819-089",
+   "url": "https://wulfkaal.github.io/claims/7809819-089",
+   "family": "ai-oversight-and-alignment-gap",
+   "name": "residual adversarial probing survives calibration",
+   "claim": "Even with blinded canaries and compliant holdouts, adversarial actors will keep probing the line between legitimate improvisation and prohibited authority drift; the architecture aims at deterrence and swift loss absorption, not perfection.",
+   "conditions": [
+    "A structural limitation the Article states about its own architecture."
+   ],
+   "topics": [
+    "ai-and-agents",
+    "governance-design"
    ]
   }
  ]

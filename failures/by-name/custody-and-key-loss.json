@@ -3,20 +3,25 @@
  "specific_names": [
   "Irrevocability of decentralized errors",
   "Irrevocability of error under code-is-law",
+  "antecedent-debt pledge creates indirect preference",
   "cold storage retrieval latency",
   "combined custody and brokerage role",
   "custody gap blocks institutional entry",
+  "encumbered vault collateral is not bankruptcy remote",
+  "escrow collateral stalls in stay litigation",
   "exchange IOU substitution for asset ownership",
   "exchange honeypot",
   "hot wallet exposure",
+  "insolvency capture of posted agent collateral",
   "irrecoverable private key loss",
   "no written loss allocation policy",
   "ownership surrender as price of access",
+  "post-claim top-up reopens preference risk",
   "single agent key person risk",
   "underdeveloped custody suppresses institutional demand",
   "uninsured custody providers"
  ],
- "count": 14,
+ "count": 19,
  "claims": [
   {
    "id": "kaal:claim:3227967-034",
@@ -198,6 +203,76 @@
    "year": "2022",
    "quote": "By having the crypto exchange perform the services of a traditional broker/dealer and custody holder, digital asset exchanges face uncertainties and increased liability that do not impact traditional exchanges.124",
    "citation": "Wulf A. Kaal, Samuel Evans, Hayley Howe, Digital Asset Valuation (2022). SSRN: https://ssrn.com/abstract=4033886"
+  },
+  {
+   "id": "kaal:claim:7809819-023",
+   "url": "https://wulfkaal.github.io/claims/7809819-023",
+   "claim": "Poorly structured custody of posted collateral exposes it to estate-property disputes under 11 U.S.C. section 541(a) and delays counterparty recovery under the automatic stay of section 362(a).",
+   "specific_name": "insolvency capture of posted agent collateral",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Applies when the party posting collateral becomes a bankruptcy debtor."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Insolvency capture: Even when collateral is posted to backstop agent conduct, poorly structured custody arrangements expose the collateral to estate-property disputes under 11 U.S.C. section 541(a) and delay counterparty recovery under the automatic stay of 11 U.S.C. section 362(a).",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-063",
+   "url": "https://wulfkaal.github.io/claims/7809819-063",
+   "claim": "Simple third-party escrow is unsuitable for high-exposure boundary envelopes, because estate challenges and stay disputes can add months of litigation delay even where courts eventually exclude the escrowed funds.",
+   "specific_name": "escrow collateral stalls in stay litigation",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Courts are divided on what portion of escrowed funds enters the estate."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Even where courts eventually exclude the escrowed funds from the estate, estate challenges and stay disputes under 11 U.S.C. section 362(a) introduce months of litigation delay that defeat machine-speed boundary settlement. Simple escrow is therefore unsuitable for high-exposure boundary envelopes.",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-066",
+   "url": "https://wulfkaal.github.io/claims/7809819-066",
+   "claim": "When a debtor pledges collateral to a bank to secure a letter of credit issued for an antecedent debt, the pledge creates an indirect preferential transfer recoverable from the beneficiary.",
+   "specific_name": "antecedent-debt pledge creates indirect preference",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Reported from In re Compton; on rehearing recovery was limited to the collateral the bank actually foreclosed, capped by what the beneficiary received."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "When a debtor pledges collateral to an issuing bank to secure a letter of credit issued for an antecedent debt, that pledge creates an indirect preferential transfer recoverable from the beneficiary under 11 U.S.C. sections 547 and 550.",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-067",
+   "url": "https://wulfkaal.github.io/claims/7809819-067",
+   "claim": "Any post-claim collateral top-up, retroactive credit increase or new reimbursement pledge made after a claim accrues reopens indirect-preference risk.",
+   "specific_name": "post-claim top-up reopens preference risk",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "Applies to collateral changes made after a claim accrues."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Conversely, any post-claim collateral top-up, retroactive credit increase, or new reimbursement pledge made after a claim accrues reopens Compton preference risk.",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
+  },
+  {
+   "id": "kaal:claim:7809819-068",
+   "url": "https://wulfkaal.github.io/claims/7809819-068",
+   "claim": "Collateral encumbered by a perfected lien is not bankruptcy-remote: it remains property of the debtor's estate subject to the automatic stay, and the secured creditor receives adequate protection rather than an immediate draw.",
+   "specific_name": "encumbered vault collateral is not bankruptcy remote",
+   "conditions": [
+    "Stated for United States law as the Article reads it.",
+    "The Article applies the same conclusion to segregated on-chain vaults."
+   ],
+   "source": "The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law",
+   "year": "2026",
+   "quote": "Under 11 U.S.C. sections 541(a) and 362(a)(4)-(6), collateral encumbered by a perfected lien remains property of the debtor's estate and subject to the automatic stay; the secured creditor receives adequate protection rather than an immediate draw.",
+   "citation": "Wulf A. Kaal, The Boundary of the Agent Economy: Institutional Architecture for Accountability Where Autonomous Agents Meet Human Law (2026). SSRN: https://ssrn.com/abstract=7809819"
   }
  ]
 }
