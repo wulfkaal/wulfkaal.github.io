@@ -39,6 +39,7 @@ def load_records(repo):
     slugs = set()
     for path in sorted((repo / "essays-src").glob("*.json")):
         source = json.loads(path.read_text(encoding="utf-8"))
+        if not (source.get("schema_version") == "kaal-essay-source-v1"): raise RuntimeError(f"Unsupported schema_version in {path}")
         slug = source["slug"]
         if slug in slugs:
             raise RuntimeError(f"Duplicate essay slug: {slug}")

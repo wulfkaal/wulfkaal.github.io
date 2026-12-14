@@ -1,0 +1,278 @@
+{
+  "schema_version": "kaal-sweep-manifest-v1",
+  "defaults": {
+    "method": "GET",
+    "follow_redirects": false,
+    "timeout_seconds": 30,
+    "samples": 5,
+    "user_agent": "Python-urllib/3"
+  },
+  "latency_slo_ms": {
+    "shard": {
+      "p95_warn_above": 250,
+      "p95_fail_above": 350
+    },
+    "bulk": {
+      "p95_warn_above": 1000,
+      "p95_fail_above": 1500
+    },
+    "page": {
+      "p95_warn_above": 1000,
+      "p95_fail_above": 1500
+    },
+    "api": {
+      "p95_warn_above": 1000,
+      "p95_fail_above": 1500
+    }
+  },
+  "layer1_get": [
+    {
+      "id": "gh-llms",
+      "url": "https://wulfkaal.github.io/llms.txt",
+      "status": 200,
+      "content_type": "text/plain",
+      "parse": "text",
+      "class": "shard"
+    },
+    {
+      "id": "gh-llms-full",
+      "url": "https://wulfkaal.github.io/llms-full.txt",
+      "status": 200,
+      "content_type": "text/plain",
+      "parse": "text",
+      "class": "shard"
+    },
+    {
+      "id": "gh-person",
+      "url": "https://wulfkaal.github.io/person.jsonld",
+      "status": 200,
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-papers",
+      "url": "https://wulfkaal.github.io/papers.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "bulk"
+    },
+    {
+      "id": "gh-claims-index",
+      "url": "https://wulfkaal.github.io/claims/index.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "bulk"
+    },
+    {
+      "id": "gh-claims-all",
+      "url": "https://wulfkaal.github.io/claims/all.jsonl",
+      "status": 200,
+      "parse": "jsonl",
+      "class": "bulk"
+    },
+    {
+      "id": "gh-topic-index",
+      "url": "https://wulfkaal.github.io/claims/by-topic/index.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-topic-shard",
+      "url": "https://wulfkaal.github.io/claims/by-topic/ai-and-agents.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "bulk"
+    },
+    {
+      "id": "gh-essays-index",
+      "url": "https://wulfkaal.github.io/essays/index.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-essays-all",
+      "url": "https://wulfkaal.github.io/essays/all.jsonl",
+      "status": 200,
+      "parse": "jsonl",
+      "class": "shard"
+    },
+    {
+      "id": "gh-positions-recent",
+      "url": "https://wulfkaal.github.io/positions/recent.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-failures-index",
+      "url": "https://wulfkaal.github.io/failures/index.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "bulk"
+    },
+    {
+      "id": "gh-citations",
+      "url": "https://wulfkaal.github.io/citations-openalex.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-graph-manifest",
+      "url": "https://wulfkaal.github.io/agentic-claim-graph/v1/manifest.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-graph-updates",
+      "url": "https://wulfkaal.github.io/agentic-claim-graph/v1/updates.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "shard"
+    },
+    {
+      "id": "gh-robots",
+      "url": "https://wulfkaal.github.io/robots.txt",
+      "status": 200,
+      "content_type": "text/plain",
+      "parse": "text",
+      "class": "shard"
+    },
+    {
+      "id": "com-home",
+      "url": "https://wulfkaal.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "parse": "text",
+      "class": "page"
+    },
+    {
+      "id": "com-llms",
+      "url": "https://wulfkaal.com/llms.txt",
+      "status": 200,
+      "content_type": "text/plain",
+      "parse": "text",
+      "class": "page"
+    },
+    {
+      "id": "com-sitemap",
+      "url": "https://wulfkaal.com/sitemap.xml",
+      "status": 200,
+      "parse": "xml",
+      "class": "page"
+    },
+    {
+      "id": "com-blog",
+      "url": "https://wulfkaal.com/blog/",
+      "status": 200,
+      "content_type": "text/html",
+      "parse": "text",
+      "class": "page"
+    },
+    {
+      "id": "com-agent-card",
+      "url": "https://wulfkaal.com/.well-known/agent-card.json",
+      "status": 200,
+      "content_type": "application/json",
+      "parse": "json",
+      "class": "page"
+    }
+  ],
+  "layer2_post": [
+    {
+      "id": "answer-covered",
+      "url": "https://kaal-answer-service.wulf577462.chatgpt.site/api/answer",
+      "payload": {
+        "question": "What is dynamic regulation?"
+      },
+      "status": 200,
+      "parse": "json",
+      "require_keys": [
+        "answer_contract_version",
+        "coverage_status",
+        "claims"
+      ],
+      "class": "api"
+    },
+    {
+      "id": "rpc-tools-list",
+      "url": "https://kaal-answer-service.wulf577462.chatgpt.site/api/rpc",
+      "payload": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "tools/list"
+      },
+      "status": 200,
+      "parse": "json",
+      "require_keys": [
+        "jsonrpc",
+        "result"
+      ],
+      "class": "api"
+    }
+  ],
+  "cross_surface": [
+    {
+      "id": "claims-count-live-vs-local",
+      "kind": "jsonl_line_count_equals_local",
+      "url_id": "gh-claims-all",
+      "local_path": "claims/all.jsonl"
+    },
+    {
+      "id": "papers-live-vs-local",
+      "kind": "sha256_equals_local",
+      "url_id": "gh-papers",
+      "local_path": "papers.json"
+    },
+    {
+      "id": "home-hero-vs-roster",
+      "kind": "regex_int_equals_local_json_len",
+      "url_id": "com-home",
+      "regex": "(\\d{2,4}) scholarly works",
+      "local_path": "papers.json",
+      "json_list_key": "works",
+      "user_agent": "Mozilla/5.0 (compatible; kaal-visibility-sweep/1.0)"
+    }
+  ],
+  "layer3_local": [
+    {
+      "id": "unittest",
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests"
+      ]
+    },
+    {
+      "id": "corpus-counts",
+      "argv": [
+        "python3",
+        "tools/check_corpus_counts.py"
+      ]
+    },
+    {
+      "id": "graph-release-local",
+      "argv": [
+        "python3",
+        "tools/verify_graph_release.py",
+        "agentic-claim-graph/v1"
+      ]
+    }
+  ]
+}

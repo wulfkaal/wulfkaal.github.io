@@ -1,0 +1,485 @@
+{
+  "schema_version": "kaal-sweep-report-v1",
+  "manifest_sha256": "353faa0d240343e5d3737aeacf50aec70c62976132a18c9f0b2fca14b0244f41",
+  "ran_at_utc": "2026-12-12T01:16:35Z",
+  "layers": [
+    "1",
+    "2",
+    "3"
+  ],
+  "checks": 29,
+  "failed": 7,
+  "warned": 0,
+  "results": {
+    "layer1": [
+      {
+        "id": "gh-llms",
+        "url": "https://wulfkaal.github.io/llms.txt",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "bytes": 18932,
+        "body_sha256": "1ccdc355581b7b3e0c0919d5caf9e3fbe1608caa9e5fb92378b99653f67f5805",
+        "samples": 5,
+        "p50_ms": 79,
+        "p95_ms": 88,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-llms-full",
+        "url": "https://wulfkaal.github.io/llms-full.txt",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "bytes": 15633,
+        "body_sha256": "bfa2c6f73b7aa67591ab84dadd877de4e7b998f7466dce19909fe1e9f074a50f",
+        "samples": 5,
+        "p50_ms": 88,
+        "p95_ms": 91,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-person",
+        "url": "https://wulfkaal.github.io/person.jsonld",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/ld+json",
+        "bytes": 2543,
+        "body_sha256": "c5e0c3a3317bd3533d1729063040af035d6974603c18bec4e25bb8c4b51df5b6",
+        "samples": 5,
+        "p50_ms": 73,
+        "p95_ms": 106,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-papers",
+        "url": "https://wulfkaal.github.io/papers.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 161421,
+        "body_sha256": "b3705d26b5a171be6bd78833916b099993d4e5a5bd1dea7299d33474f692d1ed",
+        "samples": 5,
+        "p50_ms": 110,
+        "p95_ms": 190,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-claims-index",
+        "url": "https://wulfkaal.github.io/claims/index.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 6115627,
+        "body_sha256": "24edcc52b68f5c5be3be8a90643bd26c290679d27833520ff4ead9100473d5d0",
+        "samples": 5,
+        "p50_ms": 261,
+        "p95_ms": 282,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-claims-all",
+        "url": "https://wulfkaal.github.io/claims/all.jsonl",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/octet-stream",
+        "bytes": 13730481,
+        "body_sha256": "c2a3e8a4d4149bfd3d5ab4d93b12930d2abb01c40dfc0dee5a4a968711c5b539",
+        "samples": 5,
+        "p50_ms": 419,
+        "p95_ms": 443,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-topic-index",
+        "url": "https://wulfkaal.github.io/claims/by-topic/index.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 7066,
+        "body_sha256": "dcdb8d9c70df10af48c4341c7b5e7caadee5efff9f2e3027b03ec40bc2543108",
+        "samples": 5,
+        "p50_ms": 77,
+        "p95_ms": 191,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-topic-shard",
+        "url": "https://wulfkaal.github.io/claims/by-topic/ai-and-agents.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 18708,
+        "body_sha256": "c249d6e6c795427d0659bebe0cb33191d1110b74a6347b5f3f2cc543dd6b1025",
+        "samples": 5,
+        "p50_ms": 82,
+        "p95_ms": 93,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-essays-index",
+        "url": "https://wulfkaal.github.io/essays/index.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 16552,
+        "body_sha256": "cdc76bda68c1814112351e828395d54f6c8bd344d9cdbdcbf6b4c7bbe107a86f",
+        "samples": 5,
+        "p50_ms": 84,
+        "p95_ms": 112,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-essays-all",
+        "url": "https://wulfkaal.github.io/essays/all.jsonl",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/octet-stream",
+        "bytes": 13365,
+        "body_sha256": "bec0cfab70bc56a10aa634251bb9f8bd22b43b7bca63de3888e189c00ee0e6c5",
+        "samples": 5,
+        "p50_ms": 80,
+        "p95_ms": 98,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-positions-recent",
+        "url": "https://wulfkaal.github.io/positions/recent.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 68982,
+        "body_sha256": "1b4b09b6c4148d795502b0da48604ab0b840bad859fa3ca9bfdaa64a0f5df263",
+        "samples": 5,
+        "p50_ms": 98,
+        "p95_ms": 166,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-failures-index",
+        "url": "https://wulfkaal.github.io/failures/index.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 1389050,
+        "body_sha256": "8b5e2477377c7253b9f6d093ab2d17558a0d44405970a0447bc7a3d5d0e6193d",
+        "samples": 5,
+        "p50_ms": 179,
+        "p95_ms": 184,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-citations",
+        "url": "https://wulfkaal.github.io/citations-openalex.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 1078,
+        "body_sha256": "19bd70dbc2cfee803efeffcd72b5193d41123f00f131ef3bcedd0ee63008f240",
+        "samples": 5,
+        "p50_ms": 74,
+        "p95_ms": 84,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-graph-manifest",
+        "url": "https://wulfkaal.github.io/agentic-claim-graph/v1/manifest.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 754,
+        "body_sha256": "020c54d9396150d0f9f2323441fb7bd248b89a0741653dd9fa7f42d620d6f2d3",
+        "samples": 5,
+        "p50_ms": 86,
+        "p95_ms": 125,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-graph-updates",
+        "url": "https://wulfkaal.github.io/agentic-claim-graph/v1/updates.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 7429,
+        "body_sha256": "693c268278802d717c9763af85b5e6ac6aa5039f83839801831930f726336ad3",
+        "samples": 5,
+        "p50_ms": 82,
+        "p95_ms": 89,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "gh-robots",
+        "url": "https://wulfkaal.github.io/robots.txt",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "bytes": 2151,
+        "body_sha256": "49e55cc524b2295d680aaa5059caf696b01ca9ae4cf258e79f7150aea2ede1a9",
+        "samples": 5,
+        "p50_ms": 82,
+        "p95_ms": 93,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "com-home",
+        "url": "https://wulfkaal.com/",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 403,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "samples": 5,
+        "p50_ms": 148,
+        "p95_ms": 170,
+        "failures": [
+          "sample 1/5: status 403 != 200",
+          "sample 2/5: status 403 != 200",
+          "sample 3/5: status 403 != 200",
+          "sample 4/5: status 403 != 200",
+          "sample 5/5: status 403 != 200"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "com-llms",
+        "url": "https://wulfkaal.com/llms.txt",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 403,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "samples": 5,
+        "p50_ms": 145,
+        "p95_ms": 183,
+        "failures": [
+          "sample 1/5: status 403 != 200",
+          "sample 1/5: content-type 'text/html; charset=UTF-8' missing 'text/plain'",
+          "sample 2/5: status 403 != 200",
+          "sample 2/5: content-type 'text/html; charset=UTF-8' missing 'text/plain'",
+          "sample 3/5: status 403 != 200",
+          "sample 3/5: content-type 'text/html; charset=UTF-8' missing 'text/plain'",
+          "sample 4/5: status 403 != 200",
+          "sample 4/5: content-type 'text/html; charset=UTF-8' missing 'text/plain'",
+          "sample 5/5: status 403 != 200",
+          "sample 5/5: content-type 'text/html; charset=UTF-8' missing 'text/plain'"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "com-sitemap",
+        "url": "https://wulfkaal.com/sitemap.xml",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 403,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "samples": 5,
+        "p50_ms": 153,
+        "p95_ms": 160,
+        "failures": [
+          "sample 1/5: status 403 != 200",
+          "sample 1/5: parse(xml): no element found: line 1, column 0",
+          "sample 2/5: status 403 != 200",
+          "sample 2/5: parse(xml): no element found: line 1, column 0",
+          "sample 3/5: status 403 != 200",
+          "sample 3/5: parse(xml): no element found: line 1, column 0",
+          "sample 4/5: status 403 != 200",
+          "sample 4/5: parse(xml): no element found: line 1, column 0",
+          "sample 5/5: status 403 != 200",
+          "sample 5/5: parse(xml): no element found: line 1, column 0"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "com-blog",
+        "url": "https://wulfkaal.com/blog/",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 403,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "samples": 5,
+        "p50_ms": 161,
+        "p95_ms": 221,
+        "failures": [
+          "sample 1/5: status 403 != 200",
+          "sample 2/5: status 403 != 200",
+          "sample 3/5: status 403 != 200",
+          "sample 4/5: status 403 != 200",
+          "sample 5/5: status 403 != 200"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "com-agent-card",
+        "url": "https://wulfkaal.com/.well-known/agent-card.json",
+        "method": "GET",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 11222,
+        "body_sha256": "dd5f4faca34235feecc806a38f7fe27d65e51fab1c8fc78efd5cac89e2ed0cac",
+        "samples": 5,
+        "p50_ms": 139,
+        "p95_ms": 166,
+        "failures": [],
+        "warnings": []
+      }
+    ],
+    "layer2": [
+      {
+        "id": "answer-covered",
+        "url": "https://kaal-answer-service.wulf577462.chatgpt.site/api/answer",
+        "method": "POST",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json",
+        "bytes": 2451,
+        "body_sha256": "aa35bf8a0ddba5dcab3b45d895c62e55bed1585993d582c13c14afba55bb4ba4",
+        "samples": 5,
+        "p50_ms": 203,
+        "p95_ms": 213,
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "rpc-tools-list",
+        "url": "https://kaal-answer-service.wulf577462.chatgpt.site/api/rpc",
+        "method": "POST",
+        "user_agent": "Python-urllib/3",
+        "status": 200,
+        "content_type": "application/json",
+        "bytes": 474,
+        "body_sha256": "7ef13d5b19355ada92989e54fa399aeb5e3a0d3c511453b549b85ba8765395d1",
+        "samples": 5,
+        "p50_ms": 153,
+        "p95_ms": 289,
+        "failures": [],
+        "warnings": []
+      }
+    ],
+    "cross_surface": [
+      {
+        "id": "claims-count-live-vs-local",
+        "kind": "jsonl_line_count_equals_local",
+        "observed": 5748,
+        "expected": 5655,
+        "failures": [
+          "observed 5748 != expected 5655"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "papers-live-vs-local",
+        "kind": "sha256_equals_local",
+        "observed": "b3705d26b5a171be6bd78833916b099993d4e5a5bd1dea7299d33474f692d1ed",
+        "expected": "aee57831cb64af7daf8f6e71848a2c693ecfa11f6210a9aa01ec795fab7f6370",
+        "failures": [
+          "observed b3705d26b5a171be6bd78833916b099993d4e5a5bd1dea7299d33474f692d1ed != expected aee57831cb64af7daf8f6e71848a2c693ecfa11f6210a9aa01ec795fab7f6370"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "home-hero-vs-roster",
+        "kind": "regex_int_equals_local_json_len",
+        "observed": 134,
+        "expected": 140,
+        "failures": [
+          "observed 134 != expected 140"
+        ],
+        "warnings": []
+      }
+    ],
+    "layer3": [
+      {
+        "id": "unittest",
+        "argv": [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests"
+        ],
+        "returncode": 0,
+        "seconds": 19.3,
+        "tail": [
+          "Ran 119 tests in 18.994s",
+          "",
+          "OK"
+        ],
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "corpus-counts",
+        "argv": [
+          "python3",
+          "tools/check_corpus_counts.py"
+        ],
+        "returncode": 0,
+        "seconds": 1.5,
+        "tail": [
+          "  essays                   10  (lines of essays/all.jsonl)",
+          "",
+          "checked 32 surfaces: all published counts match the corpus, nothing to fix"
+        ],
+        "failures": [],
+        "warnings": []
+      },
+      {
+        "id": "graph-release-local",
+        "argv": [
+          "python3",
+          "tools/verify_graph_release.py",
+          "agentic-claim-graph/v1"
+        ],
+        "returncode": 0,
+        "seconds": 0.0,
+        "tail": [
+          "",
+          "==================================================================",
+          "all checks passed"
+        ],
+        "failures": [],
+        "warnings": []
+      }
+    ]
+  }
+}
